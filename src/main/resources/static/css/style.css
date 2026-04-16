@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Fascinate&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Limelight&family=Monsieur+La+Doulaise&family=Roboto:ital,wght@0,100..900;1,100..900&family=UnifrakturMaguntia&display=swap');
+
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	height: 100vh;
+	background-color: antiquewhite;
+	font-family: "Inter", sans-serif;
+}
+
+.main-container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.table-container {
+	background: #ffffff;
+	padding: 15px;
+	border-radius: 10px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+	  
+}
+
+table {
+	border-collapse: collapse;
+	width: 600px;
+	text-align: center;
+}
+
+.table-heading {
+	padding: 10px;
+	font-size: 25px;
+	font-weight: bold;
+	text-align: center
+}
+
+.Heading-container {
+	padding: 10px;
+}
+
+.Heading-container h1{
+	text-align: center;	
+}
+
+.msg-container {
+	padding: 10px;
+	text-align: center;
+	color: green;
+	text-align: 15px;
+}
+
+.names {
+	padding: 10px;
+	font-size: 20px;
+	color: red;
+}
+
+.data {
+	padding: 10px;
+	font-weight: bold;
+	font-size: 20px;
+	text-align: left;
+}
